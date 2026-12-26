@@ -31,4 +31,4 @@ Clay, Claygent, Apollo, Sales Navigator, ZoomInfo, HeyReach, Smartlead, Instantl
 ## Talk to me
 
 Tell me what you sell and who you want to reach.
-[Email](mailto:yashkarani850@gmail.com) or [LinkedIn](https://www.linkedin.com/in/yash-karani)
+**[Book a 30-minute call](https://calendly.com/yashkarani/strategy-call)**, or reach me by [email](mailto:yashkarani850@gmail.com) or [LinkedIn](https://www.linkedin.com/in/yash-karani)
